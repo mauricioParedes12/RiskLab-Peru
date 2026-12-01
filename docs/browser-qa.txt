@@ -1,0 +1,3 @@
+initial: 35.689% S/ 74.50
+stress: 42.725%
+OK: 5 pestañas, tensión, CSV, entrada inválida, restauración; sin errores JS. Interfaz renderizada con puente a funciones Python, pues navegación HTTP en Chromium está bloqueada en este entorno. HTTP probado aparte por unittest.
