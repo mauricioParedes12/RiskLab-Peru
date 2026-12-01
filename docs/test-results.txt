@@ -1,0 +1,27 @@
+test_bad_amount (test_risklab.NumericsTests.test_bad_amount) ... ok
+test_bad_n (test_risklab.NumericsTests.test_bad_n) ... ok
+test_budget_monotonic (test_risklab.NumericsTests.test_budget_monotonic) ... ok
+test_csv_duplicate (test_risklab.NumericsTests.test_csv_duplicate) ... ok
+test_csv_invalid (test_risklab.NumericsTests.test_csv_invalid) ... ok
+test_csv_skip (test_risklab.NumericsTests.test_csv_skip) ... ok
+test_http (test_risklab.NumericsTests.test_http) ... 127.0.0.1 - - [01/Dec/2026 00:32:19] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 00:32:19] "POST /api/analyze HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 00:32:19] "POST /api/analyze HTTP/1.1" 400 -
+ok
+test_normal (test_risklab.NumericsTests.test_normal) ... ok
+test_period (test_risklab.NumericsTests.test_period) ... ok
+test_pipeline (test_risklab.NumericsTests.test_pipeline) ... ok
+test_regression_constant (test_risklab.NumericsTests.test_regression_constant) ... ok
+test_regression_exact (test_risklab.NumericsTests.test_regression_exact) ... ok
+test_simpson_cubic (test_risklab.NumericsTests.test_simpson_cubic) ... ok
+test_simpson_odd (test_risklab.NumericsTests.test_simpson_odd) ... ok
+test_tail (test_risklab.NumericsTests.test_tail) ... ok
+test_taylor_convergence (test_risklab.NumericsTests.test_taylor_convergence) ... ok
+test_taylor_loss (test_risklab.NumericsTests.test_taylor_loss) ... ok
+test_taylor_zero (test_risklab.NumericsTests.test_taylor_zero) ... ok
+test_trapezoid_linear (test_risklab.NumericsTests.test_trapezoid_linear) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.611s
+
+OK
