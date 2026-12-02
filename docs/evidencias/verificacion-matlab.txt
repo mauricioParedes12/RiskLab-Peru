@@ -1,0 +1,5 @@
+run('matlab/verificar.m')
+a=-0.0000064524 b=0.1127038806 sigma=0.0041046765
+Simpson P=0.3568943164, Trapecio P=0.3569589751, Referencia P=0.3568943865
+Sobrecosto esperado Taylor: 74.49808159 PEN
+diary off
