@@ -107,9 +107,9 @@ La comprobación independiente se ejecutó con el dataset sintético: Simpson 0,
 
 ## Documentación
 
-- [Perfil del proyecto](docs/01-perfil-proyecto.md)
-- [Reporte QA](docs/02-reporte-QA.md)
-- [Guion de sustentación](docs/03-guion-defensa.md)
+- [Perfil del proyecto](docs/01-perfil-proyecto.pdf)
+- [Reporte QA](docs/02-reporte-QA.pdf)
+- [Sustentación](docs/03-sustentacion.pdf)
 - [Evidencias](docs/evidencias/)
 
 ## Alcance y limitaciones
